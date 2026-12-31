@@ -28,9 +28,9 @@ currently   : Building ZETA, Zenith & Atelier
 
 ## 🚀 &nbsp; What I'm Building
 
-- 📷 **ZETA**: a fully offline photo organizer
-- 📄 **Zenith**: a privacy-first PDF workspace that runs in your browser
-- 👕 **Atelier**: a digital wardrobe that styles outfits using colour theory
+-  **ZETA**: a fully offline photo organizer
+-  **Zenith**: a privacy-first PDF workspace that runs in your browser
+-  **Atelier**: a digital wardrobe that styles outfits using colour theory
 
 ---
 
