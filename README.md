@@ -4,73 +4,108 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=580&lines=CS+Student+%40+BITS+Pilani%2C+Dubai+%F0%9F%87%A6%F0%9F%87%AA" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=2500&pause=1000&color=64FFDA&center=true&vCenter=true&width=400&lines=AI+%C2%B7+ML+%C2%B7+DSA+%C2%B7+OOP" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=580&lines=CS+student+%40+BITS+Pilani%2C+Dubai;I+turn+caffeine+into+side+projects;Currently+arguing+with+a+compiler;May+the+source+be+with+you" />
 </div>
 
 <br/>
 
 ---
 
-## 🧑‍💻 &nbsp; Who Am I?
+## 🧑‍💻 &nbsp; Player Profile
 
 ```yaml
 name        : Yallanki Aaslesh Chowdhary
-education   : B.E. Computer Science @ BITS Pilani, Dubai (2024 → Present)
-interests   : [ Machine Learning, Computer Vision, OCR Systems, OOP Design ]
-currently   : Building OCR pipelines & Java desktop systems
+class       : CS Undergrad @ BITS Pilani, Dubai (2024 → Present)
+skill_tree  : [ AI Security, Machine Learning, Full-Stack, Mobile ]
+main_quest  : Ship Zenith, Obsidian, Beta & Atelier
+side_quest  : Make tools that stop AI agents from being fooled
+weakness    : "Just one more feature" at 2 AM
 ```
 
 ---
 
-## 🛠 &nbsp; Tech Arsenal
+## 🚀 &nbsp; Active Quests
+
+| Project | The mission | Built with |
+|---|---|---|
+| 📄 **Zenith** | Privacy-first PDF workspace with 77+ tools, running entirely in the browser | React, TypeScript, Vite, pdf-lib |
+| 🎟️ **Obsidian** | Student app for events, group chats and signed QR passes | Node.js, Express, PostgreSQL, WebSockets |
+| ✅ **Beta** | Reminder-first habit tracker with one-tap completion | React Native, Expo, TypeScript |
+| 👕 **Atelier** | Local-first wardrobe app that styles outfits using colour theory | React, TypeScript, Dexie, Capacitor |
+
+### 📂 Loot You Can Actually Open
+
+| Repository | What it does |
+|---|---|
+| [**MCP Firewall**](https://github.com/aasleshYx45/mcp-firewall-main) | ML security layer that checks tool output for prompt injection before an AI agent acts on it |
+| [**OCR Bank Statement Extraction**](https://github.com/aasleshYx45/OCR-Based-Bank-Statement-Extraction) | Hybrid table extraction: Camelot for bordered tables, DBSCAN clustering for borderless |
+| [**Campus Events Hub**](https://github.com/aasleshYx45/CAMPUS-EVENTS-HUB-APPLICATION) | Java Swing desktop app for managing campus events and registrations |
+
+---
+
+## 🛠 &nbsp; Inventory
 
 <div align="center">
 
 ### 〔 Languages 〕
-<img src="https://skillicons.dev/icons?i=python,java,c,html&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,c,swift,html,css&theme=dark&perline=8" />
+
+### 〔 Web · Mobile 〕
+<img src="https://skillicons.dev/icons?i=react,angular,vite,tailwind,nodejs,express,fastapi,dotnet&theme=dark&perline=8" />
+
+![React Native](https://img.shields.io/badge/React_Native-112240?style=for-the-badge&logo=react&logoColor=00D9FF)
+![Expo](https://img.shields.io/badge/Expo-112240?style=for-the-badge&logo=expo&logoColor=00D9FF)
+![Capacitor](https://img.shields.io/badge/Capacitor-112240?style=for-the-badge&logo=capacitor&logoColor=00D9FF)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-112240?style=for-the-badge&logo=swift&logoColor=00D9FF)
 
 ### 〔 AI · ML · Data 〕
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark&perline=8" />
 
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-112240?style=for-the-badge&logo=huggingface&logoColor=00D9FF)
+![MCP](https://img.shields.io/badge/MCP-112240?style=for-the-badge&logo=modelcontextprotocol&logoColor=00D9FF)
 ![Pandas](https://img.shields.io/badge/Pandas-112240?style=for-the-badge&logo=pandas&logoColor=00D9FF)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-112240?style=for-the-badge&logo=scikit-learn&logoColor=00D9FF)
-![Tesseract](https://img.shields.io/badge/Tesseract_OCR-112240?style=for-the-badge&logo=google&logoColor=64FFDA)
-![Camelot](https://img.shields.io/badge/Camelot-112240?style=for-the-badge&logoColor=64FFDA)
+![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-112240?style=for-the-badge&logo=google&logoColor=00D9FF)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-112240?style=for-the-badge&logo=googlecloud&logoColor=00D9FF)
 
 ### 〔 Cloud · DevOps · DB 〕
-<img src="https://skillicons.dev/icons?i=gcp,docker,git,mysql,mongodb&theme=dark&perline=6" />
-
-![Vertex AI](https://img.shields.io/badge/Vertex_AI-112240?style=for-the-badge&logo=google&logoColor=00D9FF)
-![MLOps](https://img.shields.io/badge/MLOps-112240?style=for-the-badge&logo=googlecloud&logoColor=64FFDA)
+<img src="https://skillicons.dev/icons?i=gcp,docker,git,vercel,postgres,mysql,mongodb,sqlite&theme=dark&perline=8" />
 
 </div>
 
 ---
 
+## 🎲 &nbsp; Random Dev Wisdom
 
-## 👾 &nbsp; My Commits, Getting Devoured
+<details>
+<summary><b>Click if your code just broke 💥</b></summary>
+<br/>
 
-<div align="center">
+1. Read the error. No, actually read it.
+2. Did you save the file?
+3. `console.log` is a valid lifestyle.
+4. Blame the cache. It's usually guilty.
 
-```
-  🤖 Aaslesh's bot is hungry for commits...
-```
+</details>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHADOWXBOOSTER/SHADOWXBOOSTER/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SHADOWXBOOSTER/SHADOWXBOOSTER/output/github-contribution-grid-snake.svg">
-  <img alt="contribution snake devouring commits" src="https://raw.githubusercontent.com/SHADOWXBOOSTER/SHADOWXBOOSTER/output/github-contribution-grid-snake-dark.svg">
-</picture>
+<details>
+<summary><b>Click for a secret 🤫</b></summary>
+<br/>
 
-```
-  every green square = a problem solved 🟩
-```
+My portfolio has a space game hidden in it. Go find it: **[enter the galaxy](https://ay-sw.vercel.app/)** 🚀
 
-</div>
+</details>
+
+---
+
+## 🏆 &nbsp; Achievements Unlocked
+
+| Certificate | Issuer | Date |
+|---|---|---|
+| Introduction to Subagents | Anthropic | May 2026 |
+| Model Context Protocol: Advanced Topics | Anthropic | May 2026 |
+| Generative AI Explorer – Vertex AI | Google | Dec 2025 |
+| MLOps for Generative AI | Google | Dec 2025 |
+| Networking in Google Cloud: Network Architecture | Google | Sep 2025 |
 
 ---
 
@@ -87,6 +122,9 @@ currently   : Building OCR pipelines & Java desktop systems
 <div align="center">
 <a href="https://ay-sw.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/⚔️_Enter_the_Portfolio_Galaxy-112240?style=for-the-badge&logo=vercel&logoColor=64FFDA&labelColor=06070D&color=00D9FF" />
+</a>
+<a href="https://www.linkedin.com/in/yallanki-aaslesh-chowdhary-0a2313371/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-112240?style=for-the-badge&labelColor=06070D&color=00D9FF" />
 </a>
 
 </div>
